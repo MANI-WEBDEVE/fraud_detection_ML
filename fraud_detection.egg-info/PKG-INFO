@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: fraud_detection
+Version: 0.0.1
+Author: YourName
+Author-email: your@email.com
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: dvc
+Requires-Dist: mlflow
+Requires-Dist: flask
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
